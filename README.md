@@ -18,30 +18,30 @@ This project implements a small language runtime for a Scheme-like core language
 
 ## Installation
 
-```powershell
-cd "c:/Users/guygu/OneDrive/Desktop/ppl/ppl assignmant2"
+```bash
+cd scheme-interpreter-python-translator
 npm install
 ```
 
 ## Run the test suite
 
-```powershell
-cd "c:/Users/guygu/OneDrive/Desktop/ppl/ppl assignmant2"
+```bash
+cd scheme-interpreter-python-translator
 npm test
 ```
 
 ## Type-check and build
 
-```powershell
-cd "c:/Users/guygu/OneDrive/Desktop/ppl/ppl assignmant2"
+```bash
+cd scheme-interpreter-python-translator
 npm run typecheck
 npm run build
 ```
 
 ## Run the demo script
 
-```powershell
-cd "c:/Users/guygu/OneDrive/Desktop/ppl/ppl assignmant2"
+```bash
+cd scheme-interpreter-python-translator
 npm run demo:semantics-lab
 ```
 
