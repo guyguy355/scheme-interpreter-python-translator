@@ -9,7 +9,7 @@
 ## Commands run
 
 ```powershell
-cd "c:/Users/guygu/OneDrive/Desktop/ppl/ppl assignmant2"
+cd scheme-interpreter-python-translator
 npm test -- --reporter dot
 npx tsc --noEmit
 npm run build
